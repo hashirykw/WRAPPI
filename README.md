@@ -19,6 +19,15 @@ Website built by [Nexlyr Solutions](https://nexlyr.solutions/).
 | `carlise-ppf.html` (`/carlise-ppf`) | `en/carlise-ppf.html` (`/en/carlise-ppf`) | CARLISE PPF — exclusive authorised distributor in Norway, B2B, certificate |
 | `om-oss.html` (`/om-oss`) | `en/about.html` (`/en/about`) | About the team and company |
 | `kontakt.html` (`/kontakt`) | `en/contact.html` (`/en/contact`) | Contact |
+| `ppf-tesla-model-y.html` (`/ppf-tesla-model-y`) | `en/ppf-tesla-model-y.html` (`/en/ppf-tesla-model-y`) | PPF landing page for Tesla Model Y: prices, install, FAQ |
+| `ppf-tesla-model-3.html` (`/ppf-tesla-model-3`) | `en/ppf-tesla-model-3.html` (`/en/ppf-tesla-model-3`) | PPF landing page for Tesla Model 3: prices, install, FAQ |
+| `ppf-porsche-taycan.html` (`/ppf-porsche-taycan`) | `en/ppf-porsche-taycan.html` (`/en/ppf-porsche-taycan`) | PPF landing page for Porsche Taycan: prices, install, FAQ |
+| `ppf-bmw-i4.html` (`/ppf-bmw-i4`) | `en/ppf-bmw-i4.html` (`/en/ppf-bmw-i4`) | PPF landing page for BMW i4: prices, install, FAQ |
+| `ppf-polestar.html` (`/ppf-polestar`) | `en/ppf-polestar.html` (`/en/ppf-polestar`) | PPF landing page for Polestar: prices, install, FAQ |
+| `ppf-byd.html` (`/ppf-byd`) | `en/ppf-byd.html` (`/en/ppf-byd`) | PPF landing page for BYD: prices, install, FAQ |
+| `ppf-zeekr.html` (`/ppf-zeekr`) | `en/ppf-zeekr.html` (`/en/ppf-zeekr`) | PPF landing page for Zeekr: prices, install, FAQ |
+| `sporsmal-og-svar.html` (`/sporsmal-og-svar`) | `en/faq.html` (`/en/faq`) | Questions and answers about PPF, washing, winter, coating, vinyl and CARLISE |
+| `carlise-xpel-stek.html` (`/carlise-xpel-stek`) | `en/carlise-xpel-stek.html` (`/en/carlise-xpel-stek`) | CARLISE vs XPEL vs STEK comparison from the makers' datasheets |
 | `404.html` | | Not-found page |
 
 Old addresses (`/design-din-bil`, `/polering-og-keramisk-coating`, `/en-ppf` …) 301-redirect to the new ones in `vercel.json`. The Google Search Console verification tag is in the `<head>` of `index.html` — keep it there.
