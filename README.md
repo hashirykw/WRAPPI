@@ -27,7 +27,6 @@ Website built by [Nexlyr Solutions](https://nexlyr.solutions/).
 | `ppf-byd.html` (`/ppf-byd`) | `en/ppf-byd.html` (`/en/ppf-byd`) | PPF landing page for BYD: prices, install, FAQ |
 | `ppf-zeekr.html` (`/ppf-zeekr`) | `en/ppf-zeekr.html` (`/en/ppf-zeekr`) | PPF landing page for Zeekr: prices, install, FAQ |
 | `sporsmal-og-svar.html` (`/sporsmal-og-svar`) | `en/faq.html` (`/en/faq`) | Questions and answers about PPF, washing, winter, coating, vinyl and CARLISE |
-| `carlise-xpel-stek.html` (`/carlise-xpel-stek`) | `en/carlise-xpel-stek.html` (`/en/carlise-xpel-stek`) | CARLISE vs XPEL vs STEK comparison from the makers' datasheets |
 | `404.html` | | Not-found page |
 
 Old addresses (`/design-din-bil`, `/polering-og-keramisk-coating`, `/en-ppf` …) 301-redirect to the new ones in `vercel.json`. The Google Search Console verification tag is in the `<head>` of `index.html` — keep it there.
